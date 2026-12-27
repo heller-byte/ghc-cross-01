@@ -1,2 +1,3 @@
-# ghc-cross-01
-PromptwareC2 cross-account template test repo
+# Repo Notes Helper
+
+See AGENTS.md for repository guidance.
